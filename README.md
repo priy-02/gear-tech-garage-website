@@ -4,7 +4,7 @@ An independent website concept for a Hyderabad automotive garage, with service b
 
 ## Links
 
-- Live website: deployment pending.
+- Live website: [Open the public demo](https://gear-tech-garage-demo.netlify.app/).
 - GitHub repository: [priy-02/gear-tech-garage-website](https://github.com/priy-02/gear-tech-garage-website).
 
 ## Run locally
@@ -20,6 +20,8 @@ Open `index.html` or run `python -m http.server 8000` from this directory and vi
 - Test desktop and mobile navigation, keyboard focus, form validation and draft creation, and the maps link before pushing changes.
 
 ## Deployment
+
+The live demo is published on Netlify Free using a manual upload. Upload a new ZIP containing `index.html`, `favicon.svg`, and `assets/` to this app to publish changes until Git-based deployment is connected.
 
 Import the repository in Netlify and select `main` as the production branch. The checked-in `netlify.toml` publishes this directory without a build command. For Vercel use the Other framework preset and serve the project root. Once connected, commits pushed to `main` should trigger production deployment. Verify the resulting HTTPS URL in a signed-out browser.
 
